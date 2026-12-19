@@ -1,0 +1,751 @@
+{
+  "contacts": [
+    {
+      "name": "wall-foot-0",
+      "location": [
+        2.1818065686485073,
+        41.400143503430876
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-1",
+      "location": [
+        2.1815919928451906,
+        41.400441806201876
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-2",
+      "location": [
+        2.181159063508188,
+        41.400538925429785
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-3",
+      "location": [
+        2.1807613847715666,
+        41.40037796998806
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-4",
+      "location": [
+        2.1806319114457717,
+        41.400053225391524
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-5",
+      "location": [
+        2.1808464872490885,
+        41.399754922620524
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-6",
+      "location": [
+        2.181279416586091,
+        41.399657803392614
+      ],
+      "elevation": 13.5
+    },
+    {
+      "name": "wall-foot-7",
+      "location": [
+        2.1816770953227125,
+        41.39981875883434
+      ],
+      "elevation": 13.5
+    }
+  ],
+  "surfaceControls": [
+    {
+      "name": "roof-0",
+      "location": [
+        2.1817680272086837,
+        41.40013437918093
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-0",
+      "location": [
+        2.1816367954961406,
+        41.40012576695339
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-1",
+      "location": [
+        2.181573341096333,
+        41.400414911701745
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-1",
+      "location": [
+        2.181488664758483,
+        41.40033921561053
+      ],
+      "expectedElevation": 19.699999809265137,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-2",
+      "location": [
+        2.181171227391816,
+        41.40051001511289
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-2",
+      "location": [
+        2.1811827086789584,
+        41.40041157690162
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-3",
+      "location": [
+        2.1807972388496215,
+        41.40036397912595
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-3",
+      "location": [
+        2.180898152179463,
+        41.40030046256373
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-4",
+      "location": [
+        2.1806704528855954,
+        41.400062349641466
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-4",
+      "location": [
+        2.1808016845981384,
+        41.40007096186901
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-5",
+      "location": [
+        2.180865138997946,
+        41.399781817120655
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-5",
+      "location": [
+        2.1809498153357962,
+        41.39985751321187
+      ],
+      "expectedElevation": 19.699999809265137,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-6",
+      "location": [
+        2.181267252702463,
+        41.39968671370951
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-6",
+      "location": [
+        2.1812557714153207,
+        41.39978515192078
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "roof-7",
+      "location": [
+        2.1816412412446575,
+        41.39983274969645
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "grade-7",
+      "location": [
+        2.1815403279148162,
+        41.39989626625867
+      ],
+      "expectedElevation": 19.699999809265137,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-0",
+      "location": [
+        2.1806324294269657,
+        41.399963617734954
+      ],
+      "expectedElevation": 48,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-1",
+      "location": [
+        2.1810396041430047,
+        41.3996492088237
+      ],
+      "expectedElevation": 48,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-2",
+      "location": [
+        2.1813988759512744,
+        41.3996492088237
+      ],
+      "expectedElevation": 48,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-3",
+      "location": [
+        2.181818026394256,
+        41.399963617734954
+      ],
+      "expectedElevation": 48,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-4",
+      "location": [
+        2.1818419778481406,
+        41.40025107731095
+      ],
+      "expectedElevation": 41.39999961853027,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-5",
+      "location": [
+        2.181422827405159,
+        41.40057446933395
+      ],
+      "expectedElevation": 41.39999961853027,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-6",
+      "location": [
+        2.18101565268912,
+        41.40056548622219
+      ],
+      "expectedElevation": 41.39999961853027,
+      "toleranceMetres": 0.025
+    },
+    {
+      "name": "tower-7",
+      "location": [
+        2.1805965022461384,
+        41.40025107731095
+      ],
+      "expectedElevation": 41.39999961853027,
+      "toleranceMetres": 0.025
+    }
+  ],
+  "airControls": [
+    {
+      "name": "arena-0-0",
+      "location": [
+        2.1812192400471395,
+        41.4000983644112
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena-12-0",
+      "location": [
+        2.1813629487704476,
+        41.4000983644112
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena--12-0",
+      "location": [
+        2.1810755313238315,
+        41.4000983644112
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena-0-12",
+      "location": [
+        2.1812192400471395,
+        41.4002061617522
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena-0--12",
+      "location": [
+        2.1812192400471395,
+        41.3999905670702
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "below-canopy",
+      "location": [
+        2.1817402551544043,
+        41.40015743086672
+      ],
+      "minElevation": 29,
+      "maxElevation": 36
+    }
+  ],
+  "sourceComparisons": [
+    {
+      "name": "roof-0",
+      "sourceElevation": 38.952,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": -0.001999237060545056
+    },
+    {
+      "name": "grade-0",
+      "sourceElevation": 20.959999,
+      "meshElevation": 19.699999809265144,
+      "differenceMetres": -1.259999190734856
+    },
+    {
+      "name": "roof-1",
+      "sourceElevation": 38.977001,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": -0.027000237060548216
+    },
+    {
+      "name": "grade-1",
+      "sourceElevation": 20.514,
+      "meshElevation": 19.699999809265137,
+      "differenceMetres": -0.8140001907348626
+    },
+    {
+      "name": "roof-2",
+      "sourceElevation": 38.779999,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": 0.17000176293945657
+    },
+    {
+      "name": "grade-2",
+      "sourceElevation": 20.524,
+      "meshElevation": 19.699999809265144,
+      "differenceMetres": -0.8240001907348571
+    },
+    {
+      "name": "roof-3",
+      "sourceElevation": 38.800999,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": 0.14900176293945577
+    },
+    {
+      "name": "grade-3",
+      "sourceElevation": 20.254,
+      "meshElevation": 19.699999809265144,
+      "differenceMetres": -0.5540001907348575
+    },
+    {
+      "name": "roof-4",
+      "sourceElevation": 38.929001,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": 0.020999762939453603
+    },
+    {
+      "name": "grade-4",
+      "sourceElevation": 20.257,
+      "meshElevation": 19.699999809265144,
+      "differenceMetres": -0.5570001907348576
+    },
+    {
+      "name": "roof-5",
+      "sourceElevation": 38.904999,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": 0.04500176293945657
+    },
+    {
+      "name": "grade-5",
+      "sourceElevation": 20.156,
+      "meshElevation": 19.699999809265137,
+      "differenceMetres": -0.4560001907348621
+    },
+    {
+      "name": "roof-6",
+      "sourceElevation": 39.016998,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": -0.06699723706054783
+    },
+    {
+      "name": "grade-6",
+      "sourceElevation": 20.681,
+      "meshElevation": 19.699999809265144,
+      "differenceMetres": -0.9810001907348571
+    },
+    {
+      "name": "roof-7",
+      "sourceElevation": 38.794998,
+      "meshElevation": 38.95000076293945,
+      "differenceMetres": 0.15500276293945348
+    },
+    {
+      "name": "grade-7",
+      "sourceElevation": 20.194,
+      "meshElevation": 19.699999809265137,
+      "differenceMetres": -0.49400019073486234
+    },
+    {
+      "name": "tower-0",
+      "xy": [
+        -49,
+        -15
+      ],
+      "sourceElevation": 47.389999,
+      "toleranceMetres": 1,
+      "meshElevation": 48,
+      "differenceMetres": 0.6100009999999969
+    },
+    {
+      "name": "tower-1",
+      "xy": [
+        -15,
+        -50
+      ],
+      "sourceElevation": 47.995998,
+      "toleranceMetres": 1,
+      "meshElevation": 48,
+      "differenceMetres": 0.004001999999999839
+    },
+    {
+      "name": "tower-2",
+      "xy": [
+        15,
+        -50
+      ],
+      "sourceElevation": 47.694,
+      "toleranceMetres": 1,
+      "meshElevation": 48,
+      "differenceMetres": 0.3059999999999974
+    },
+    {
+      "name": "tower-3",
+      "xy": [
+        50,
+        -15
+      ],
+      "sourceElevation": 47.34,
+      "toleranceMetres": 1,
+      "meshElevation": 48,
+      "differenceMetres": 0.6599999999999966
+    },
+    {
+      "name": "tower-4",
+      "xy": [
+        52,
+        17
+      ],
+      "sourceElevation": 41.23,
+      "toleranceMetres": 0.5,
+      "meshElevation": 41.39999961853027,
+      "differenceMetres": 0.16999961853027656
+    },
+    {
+      "name": "tower-5",
+      "xy": [
+        17,
+        53
+      ],
+      "sourceElevation": 40.937,
+      "toleranceMetres": 0.5,
+      "meshElevation": 41.39999961853027,
+      "differenceMetres": 0.4629996185302758
+    },
+    {
+      "name": "tower-6",
+      "xy": [
+        -17,
+        52
+      ],
+      "sourceElevation": 41.396,
+      "toleranceMetres": 0.5,
+      "meshElevation": 41.39999961853027,
+      "differenceMetres": 0.003999618530272642
+    },
+    {
+      "name": "tower-7",
+      "xy": [
+        -52,
+        17
+      ],
+      "sourceElevation": 41.405998,
+      "toleranceMetres": 0.5,
+      "meshElevation": 41.39999961853027,
+      "differenceMetres": -0.005998381469723313
+    }
+  ],
+  "facadeControls": [
+    {
+      "name": "upper-bay-0",
+      "from": [
+        2.1818294447589546,
+        41.4001221122186
+      ],
+      "to": [
+        2.1817899779431373,
+        41.40012057625809
+      ],
+      "elevation": 31.8,
+      "expectedLocation": [
+        2.1818043297599043,
+        41.40012113479881
+      ],
+      "depthMetres": 0.799979315509363
+    },
+    {
+      "name": "upper-bay-5",
+      "from": [
+        2.181626732942037,
+        41.40043748194776
+      ],
+      "to": [
+        2.181600273594165,
+        41.40041546235188
+      ],
+      "elevation": 31.8,
+      "expectedLocation": [
+        2.181609895321979,
+        41.400423469599794
+      ],
+      "depthMetres": 0.799981694929571
+    },
+    {
+      "name": "lower-bay-10",
+      "from": [
+        2.1811876881464216,
+        41.40055453512477
+      ],
+      "to": [
+        2.1811897357936267,
+        41.40052493067415
+      ],
+      "elevation": 20.6,
+      "expectedLocation": [
+        2.1811889291520683,
+        41.40053659292736
+      ],
+      "depthMetres": 0.7000118296318505
+    },
+    {
+      "name": "upper-bay-16",
+      "from": [
+        2.18071051533098,
+        41.40034646216578
+      ],
+      "to": [
+        2.1807436482325193,
+        41.40033030372445
+      ],
+      "elevation": 31.8,
+      "expectedLocation": [
+        2.1807315998669243,
+        41.400336179539714
+      ],
+      "depthMetres": 0.7999962389266155
+    },
+    {
+      "name": "upper-bay-23",
+      "from": [
+        2.1806924917631814,
+        41.39987051804236
+      ],
+      "to": [
+        2.1807267273411854,
+        41.39988532673253
+      ],
+      "elevation": 31.8,
+      "expectedLocation": [
+        2.1807142777049324,
+        41.39987994160931
+      ],
+      "depthMetres": 0.7999676935653536
+    },
+    {
+      "name": "lower-bay-30",
+      "from": [
+        2.1812510661986506,
+        41.39963822863761
+      ],
+      "to": [
+        2.1812490185514455,
+        41.39966783308823
+      ],
+      "elevation": 20.6,
+      "expectedLocation": [
+        2.1812498251980332,
+        41.399656170762306
+      ],
+      "depthMetres": 0.7000037247118183
+    },
+    {
+      "name": "lower-bay-36",
+      "from": [
+        2.181749701443725,
+        41.39983966598904
+      ],
+      "to": [
+        2.1817165685421855,
+        41.39985582443036
+      ],
+      "elevation": 20.6,
+      "expectedLocation": [
+        2.181729620862996,
+        41.39984945900053
+      ],
+      "depthMetres": 0.7000034203810841
+    },
+    {
+      "name": "entrance--5",
+      "from": [
+        2.1807212157471443,
+        41.3997883116286
+      ],
+      "to": [
+        2.180749160535655,
+        41.39980927329207
+      ],
+      "elevation": 20.65,
+      "expectedLocation": [
+        2.180739422160768,
+        41.39980196844032
+      ],
+      "depthMetres": 0.849995335806391
+    },
+    {
+      "name": "entrance-upper--5",
+      "from": [
+        2.1807212157471443,
+        41.3997883116286
+      ],
+      "to": [
+        2.180749160535655,
+        41.39980927329207
+      ],
+      "elevation": 32,
+      "expectedLocation": [
+        2.180738151941064,
+        41.3998010156359
+      ],
+      "depthMetres": 0.6999950943888769
+    },
+    {
+      "name": "entrance-0",
+      "from": [
+        2.180763556335797,
+        41.39975655153242
+      ],
+      "to": [
+        2.180791501124308,
+        41.3997775131959
+      ],
+      "elevation": 20.65,
+      "expectedLocation": [
+        2.1807817631475372,
+        41.39977020864278
+      ],
+      "depthMetres": 0.8500423493450294
+    },
+    {
+      "name": "entrance-upper-0",
+      "from": [
+        2.180763556335797,
+        41.39975655153242
+      ],
+      "to": [
+        2.180791501124308,
+        41.3997775131959
+      ],
+      "elevation": 32,
+      "expectedLocation": [
+        2.180780492529173,
+        41.399769255539326
+      ],
+      "depthMetres": 0.699995030166659
+    },
+    {
+      "name": "entrance-5",
+      "from": [
+        2.1808058969244497,
+        41.39972479143625
+      ],
+      "to": [
+        2.180833841712961,
+        41.39974575309972
+      ],
+      "elevation": 20.65,
+      "expectedLocation": [
+        2.1808241033380735,
+        41.39973844824798
+      ],
+      "depthMetres": 0.849995335806391
+    },
+    {
+      "name": "entrance-upper-5",
+      "from": [
+        2.1808058969244497,
+        41.39972479143625
+      ],
+      "to": [
+        2.180833841712961,
+        41.39974575309972
+      ],
+      "elevation": 32,
+      "expectedLocation": [
+        2.18082283311837,
+        41.39973749544356
+      ],
+      "depthMetres": 0.6999950943888769
+    }
+  ]
+}

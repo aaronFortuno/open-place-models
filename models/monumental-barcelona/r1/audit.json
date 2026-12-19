@@ -1,0 +1,256 @@
+{
+  "vertices": 3076,
+  "triangles": 6188,
+  "components": 1,
+  "nonManifoldVertices": 0,
+  "finite": true,
+  "zeroAreaTriangles": 0,
+  "minimumAreaSquareMetres": 0.000036993576491730346,
+  "minimumEdgeMetres": 0.004565351611122555,
+  "signedVolume": 72587.95675423891,
+  "bbox": {
+    "min": [
+      -56.06119918823242,
+      0,
+      -57.049598693847656
+    ],
+    "max": [
+      56.06119918823242,
+      34.5,
+      54.2494010925293
+    ]
+  },
+  "edges": {
+    "total": 9282,
+    "boundary": 0,
+    "nonManifold": 0,
+    "orientationConflicts": 0
+  },
+  "passed": true,
+  "sha256": "2a7b9c266defe16a213c4e8d37b748b2384191aef1a07d36c62e6727ae6dc81f",
+  "byteLength": 74808,
+  "anchor": [
+    2.1812192400471395,
+    41.4000983644112
+  ],
+  "anchorElevation": 13.5,
+  "maximumProjectionOutsideFootprintMetres": 0.00006387261195779425,
+  "cleanup": {
+    "quantizationMetres": 0.0001,
+    "maximumVertexMoveMetres": 0.00007788080743112297,
+    "weldedEdgeCount": 16,
+    "repeatedIDFacesRemoved": 32,
+    "localCollinearRepairs": 0,
+    "cancelledCoincidentOppositeFacePairs": 0,
+    "retainedCoincidentNonAdjacentVertexGroups": [],
+    "sourceAudit": {
+      "vertices": 3092,
+      "triangles": 6220,
+      "components": 1,
+      "nonManifoldVertices": 0,
+      "finite": true,
+      "zeroAreaTriangles": 12,
+      "minimumAreaSquareMetres": 0,
+      "minimumEdgeMetres": 0,
+      "signedVolume": 72588.01287768067,
+      "bbox": {
+        "min": [
+          -56.06117248535156,
+          0,
+          -57.04961013793945
+        ],
+        "max": [
+          56.06117248535156,
+          34.5,
+          54.24940490722656
+        ]
+      },
+      "edges": {
+        "total": 9330,
+        "boundary": 0,
+        "nonManifold": 0,
+        "orientationConflicts": 0
+      },
+      "passed": false
+    },
+    "cleanedAudit": {
+      "vertices": 3076,
+      "triangles": 6188,
+      "components": 1,
+      "nonManifoldVertices": 0,
+      "finite": true,
+      "zeroAreaTriangles": 0,
+      "minimumAreaSquareMetres": 0.000036993576491730346,
+      "minimumEdgeMetres": 0.004565351611122555,
+      "signedVolume": 72587.95675423891,
+      "bbox": {
+        "min": [
+          -56.06119918823242,
+          0,
+          -57.049598693847656
+        ],
+        "max": [
+          56.06119918823242,
+          34.5,
+          54.2494010925293
+        ]
+      },
+      "edges": {
+        "total": 9282,
+        "boundary": 0,
+        "nonManifold": 0,
+        "orientationConflicts": 0
+      },
+      "passed": true
+    },
+    "relativeVolumeChange": -7.731778227512864e-7,
+    "volumeChangeCubicMetres": -0.056123441754607484,
+    "repairLog": [],
+    "safeEdgeWeldLog": [
+      {
+        "retained": 2583,
+        "removed": 2584,
+        "link": [
+          2585,
+          2581
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2599,
+        "removed": 2600,
+        "link": [
+          2601,
+          2596
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2627,
+        "removed": 2628,
+        "link": [
+          2629,
+          2625
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2639,
+        "removed": 2640,
+        "link": [
+          2641,
+          2637
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2398,
+        "removed": 2399,
+        "link": [
+          2400,
+          2401
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2440,
+        "removed": 2441,
+        "link": [
+          2442,
+          2438
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2453,
+        "removed": 2454,
+        "link": [
+          2455,
+          2481
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 2474,
+        "removed": 2475,
+        "link": [
+          2477,
+          2473
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 999,
+        "removed": 1000,
+        "link": [
+          1001,
+          996
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 1008,
+        "removed": 1009,
+        "link": [
+          1010,
+          1006
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 1023,
+        "removed": 1024,
+        "link": [
+          1025,
+          1020
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 1086,
+        "removed": 1087,
+        "link": [
+          1088,
+          1085
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 889,
+        "removed": 890,
+        "link": [
+          891,
+          887
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 901,
+        "removed": 902,
+        "link": [
+          903,
+          900
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 914,
+        "removed": 915,
+        "link": [
+          916,
+          912
+        ],
+        "geometryMoved": false
+      },
+      {
+        "retained": 935,
+        "removed": 936,
+        "link": [
+          937,
+          933
+        ],
+        "geometryMoved": false
+      }
+    ]
+  }
+}

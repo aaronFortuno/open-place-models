@@ -1,0 +1,1523 @@
+{
+  "queriedAt": "2026-12-19T08:37:11.624Z",
+  "datum": "orthometric EGM08D595",
+  "samples": [
+    {
+      "id": "tower-0",
+      "xy": [
+        -49,
+        -15
+      ],
+      "location": [
+        2.1806324294269657,
+        41.399963617734954
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1806264294269657%2C41.399957617734955%2C2.1806384294269656%2C41.39996961773495&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806309,
+              41.399964
+            ],
+            "value": 19.783001,
+            "distanceMetres": 0.13461356530822813
+          },
+          "count": 1,
+          "min": 19.783001,
+          "max": 19.783001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806278,
+              41.399966
+            ],
+            "value": 47.389999,
+            "distanceMetres": 0.4687879727896063
+          },
+          "count": 1,
+          "min": 47.389999,
+          "max": 47.389999
+        }
+      }
+    },
+    {
+      "id": "tower-1",
+      "xy": [
+        -15,
+        -50
+      ],
+      "location": [
+        2.1810396041430047,
+        41.3996492088237
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1810336041430047%2C41.399643208823704%2C2.1810456041430046%2C41.3996552088237&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1810415,
+              41.399651
+            ],
+            "value": 16.091999,
+            "distanceMetres": 0.2545965122481733
+          },
+          "count": 2,
+          "min": 16.091999,
+          "max": 16.113001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1810386,
+              41.399645
+            ],
+            "value": 47.995998,
+            "distanceMetres": 0.4759699255072691
+          },
+          "count": 2,
+          "min": 47.064999,
+          "max": 47.995998
+        }
+      }
+    },
+    {
+      "id": "tower-2",
+      "xy": [
+        15,
+        -50
+      ],
+      "location": [
+        2.1813988759512744,
+        41.3996492088237
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1813928759512744%2C41.399643208823704%2C2.1814048759512743%2C41.3996552088237&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1814004,
+              41.399649
+            ],
+            "value": 15.567,
+            "distanceMetres": 0.1293672001209348
+          },
+          "count": 1,
+          "min": 15.567,
+          "max": 15.567
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1813975,
+              41.399647
+            ],
+            "value": 47.694,
+            "distanceMetres": 0.2714054413714228
+          },
+          "count": 1,
+          "min": 47.694,
+          "max": 47.694
+        }
+      }
+    },
+    {
+      "id": "tower-3",
+      "xy": [
+        50,
+        -15
+      ],
+      "location": [
+        2.181818026394256,
+        41.399963617734954
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181812026394256%2C41.399957617734955%2C2.181824026394256%2C41.39996961773495&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1818152,
+              41.399963
+            ],
+            "value": 15.749,
+            "distanceMetres": 0.24582439634980222
+          },
+          "count": 2,
+          "min": 15.424,
+          "max": 15.749
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1818122,
+              41.399965
+            ],
+            "value": 47.34,
+            "distanceMetres": 0.5102703998766976
+          },
+          "count": 2,
+          "min": 47.34,
+          "max": 47.897999
+        }
+      }
+    },
+    {
+      "id": "tower-4",
+      "xy": [
+        52,
+        17
+      ],
+      "location": [
+        2.1818419778481406,
+        41.40025107731095
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1818359778481407%2C41.40024507731095%2C2.1818479778481406%2C41.40025707731095&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1818415,
+              41.400251
+            ],
+            "value": 15.106,
+            "distanceMetres": 0.040818972039125614
+          },
+          "count": 1,
+          "min": 15.106,
+          "max": 15.106
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1818444,
+              41.400254
+            ],
+            "value": 41.23,
+            "distanceMetres": 0.3830955300326297
+          },
+          "count": 1,
+          "min": 41.23,
+          "max": 41.23
+        }
+      }
+    },
+    {
+      "id": "tower-5",
+      "xy": [
+        17,
+        53
+      ],
+      "location": [
+        2.181422827405159,
+        41.40057446933395
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181416827405159%2C41.40056846933395%2C2.181428827405159%2C41.400580469333946&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1814247,
+              41.400573
+            ],
+            "value": 15.422,
+            "distanceMetres": 0.22628345462378896
+          },
+          "count": 1,
+          "min": 15.422,
+          "max": 15.422
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1814217,
+              41.400575
+            ],
+            "value": 40.937,
+            "distanceMetres": 0.11114048655819309
+          },
+          "count": 1,
+          "min": 40.937,
+          "max": 40.937
+        }
+      }
+    },
+    {
+      "id": "tower-6",
+      "xy": [
+        -17,
+        52
+      ],
+      "location": [
+        2.18101565268912,
+        41.40056548622219
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.18100965268912%2C41.40055948622219%2C2.18102165268912%2C41.40057148622219&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1810181,
+              41.400565
+            ],
+            "value": 16.461,
+            "distanceMetres": 0.2114024590704859
+          },
+          "count": 1,
+          "min": 16.461,
+          "max": 16.461
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1810151,
+              41.400563
+            ],
+            "value": 41.396,
+            "distanceMetres": 0.28058769398316263
+          },
+          "count": 1,
+          "min": 41.396,
+          "max": 41.396
+        }
+      }
+    },
+    {
+      "id": "tower-7",
+      "xy": [
+        -52,
+        17
+      ],
+      "location": [
+        2.1805965022461384,
+        41.40025107731095
+      ],
+      "kind": "tower",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1805905022461385%2C41.40024507731095%2C2.1806025022461384%2C41.40025707731095&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1805973,
+              41.400252
+            ],
+            "value": 16.789,
+            "distanceMetres": 0.12242372938318825
+          },
+          "count": 1,
+          "min": 16.789,
+          "max": 16.789
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806003,
+              41.400254
+            ],
+            "value": 41.405998,
+            "distanceMetres": 0.45433550816534396
+          },
+          "count": 1,
+          "min": 41.405998,
+          "max": 41.405998
+        }
+      }
+    },
+    {
+      "id": "roof-0",
+      "xy": [
+        45.82495611222029,
+        4.009164166392275
+      ],
+      "location": [
+        2.1817680272086837,
+        41.40013437918093
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1817620272086837%2C41.400128379180934%2C2.1817740272086836%2C41.40014037918093&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1817652,
+              41.400134
+            ],
+            "value": 17.608999,
+            "distanceMetres": 0.2398221440210316
+          },
+          "count": 2,
+          "min": 16.924,
+          "max": 17.608999
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1817622,
+              41.400136
+            ],
+            "value": 38.952,
+            "distanceMetres": 0.5189602699531127
+          },
+          "count": 2,
+          "min": 38.686001,
+          "max": 38.952
+        }
+      }
+    },
+    {
+      "id": "grade-0",
+      "xy": [
+        34.8668144332111,
+        3.0504509961680357
+      ],
+      "location": [
+        2.1816367954961406,
+        41.40012576695339
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1816307954961407%2C41.40011976695339%2C2.1816427954961406%2C41.400131766953386&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1816397,
+              41.400124
+            ],
+            "value": 20.157,
+            "distanceMetres": 0.31226888610037273
+          },
+          "count": 2,
+          "min": 20.106001,
+          "max": 20.157
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1816427,
+              41.400126
+            ],
+            "value": 20.959999,
+            "distanceMetres": 0.49372134207012913
+          },
+          "count": 2,
+          "min": 20.145,
+          "max": 20.959999
+        }
+      }
+    },
+    {
+      "id": "street-0",
+      "xy": [
+        62.760265979779966,
+        5.4908117931024645
+      ],
+      "location": [
+        2.181970839855341,
+        41.40014768898713
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181964839855341%2C41.400141688987134%2C2.181976839855341%2C41.40015368898713&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1819684,
+              41.400149
+            ],
+            "value": 15.08,
+            "distanceMetres": 0.2506119390617662
+          },
+          "count": 1,
+          "min": 15.08,
+          "max": 15.08
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1819654,
+              41.400147
+            ],
+            "value": 15.1,
+            "distanceMetres": 0.4606697887083773
+          },
+          "count": 1,
+          "min": 15.1,
+          "max": 15.1
+        }
+      }
+    },
+    {
+      "id": "roof-1",
+      "xy": [
+        29.568230045580812,
+        35.23804438347299
+      ],
+      "location": [
+        2.181573341096333,
+        41.400414911701745
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181567341096333%2C41.400408911701746%2C2.181579341096333%2C41.400420911701744&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1815762,
+              41.400416
+            ],
+            "value": 19.825001,
+            "distanceMetres": 0.2677064134538366
+          },
+          "count": 2,
+          "min": 19.825001,
+          "max": 20.097
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1815792,
+              41.400414
+            ],
+            "value": 38.741001,
+            "distanceMetres": 0.49964775248036425
+          },
+          "count": 2,
+          "min": 38.741001,
+          "max": 38.977001
+        }
+      }
+    },
+    {
+      "id": "grade-1",
+      "xy": [
+        22.49756633902888,
+        26.81155550916423
+      ],
+      "location": [
+        2.181488664758483,
+        41.40033921561053
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181482664758483%2C41.40033321561053%2C2.1814946647584827%2C41.40034521561053&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1814875,
+              41.400339
+            ],
+            "value": 20.077,
+            "distanceMetres": 0.10017774494404035
+          },
+          "count": 1,
+          "min": 20.077,
+          "max": 20.077
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1814845,
+              41.400341
+            ],
+            "value": 20.514,
+            "distanceMetres": 0.4004981822515312
+          },
+          "count": 1,
+          "min": 20.514,
+          "max": 20.514
+        }
+      }
+    },
+    {
+      "id": "street-1",
+      "xy": [
+        40.49561941025198,
+        48.260799916495614
+      ],
+      "location": [
+        2.181704204527557,
+        41.40053189656999
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181698204527557%2C41.40052589656999%2C2.181710204527557%2C41.400537896569986&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1817064,
+              41.40053
+            ],
+            "value": 15.581,
+            "distanceMetres": 0.2796122284757999
+          },
+          "count": 2,
+          "min": 15.579,
+          "max": 15.581
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1817094,
+              41.400532
+            ],
+            "value": 24.834,
+            "distanceMetres": 0.43398633595953484
+          },
+          "count": 1,
+          "min": 24.834,
+          "max": 24.834
+        }
+      }
+    },
+    {
+      "id": "roof-2",
+      "xy": [
+        -4.009164166392279,
+        45.82495611222029
+      ],
+      "location": [
+        2.181171227391816,
+        41.40051001511289
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181165227391816%2C41.400504015112894%2C2.181177227391816%2C41.40051601511289&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1811683,
+              41.400512
+            ],
+            "value": 20.042999,
+            "distanceMetres": 0.32950725493559774
+          },
+          "count": 4,
+          "min": 19.959,
+          "max": 20.551001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1811713,
+              41.40051
+            ],
+            "value": 38.779999,
+            "distanceMetres": 0.006292032496793378
+          },
+          "count": 1,
+          "min": 38.779999,
+          "max": 38.779999
+        }
+      }
+    },
+    {
+      "id": "grade-2",
+      "xy": [
+        -3.0504509961680384,
+        34.8668144332111
+      ],
+      "location": [
+        2.1811827086789584,
+        41.40041157690162
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1811767086789584%2C41.40040557690162%2C2.1811887086789583%2C41.40041757690162&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1811815,
+              41.400413
+            ],
+            "value": 20.249001,
+            "distanceMetres": 0.1878377439001902
+          },
+          "count": 1,
+          "min": 20.249001,
+          "max": 20.249001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1811845,
+              41.400411
+            ],
+            "value": 20.524,
+            "distanceMetres": 0.16278288764533233
+          },
+          "count": 1,
+          "min": 20.524,
+          "max": 20.524
+        }
+      }
+    },
+    {
+      "id": "street-2",
+      "xy": [
+        -5.490811793102469,
+        62.760265979779966
+      ],
+      "location": [
+        2.1811534835844135,
+        41.40066214689395
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1811474835844136%2C41.40065614689395%2C2.1811594835844135%2C41.40066814689395&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1811545,
+              41.400661
+            ],
+            "value": 16.202999,
+            "distanceMetres": 0.15330890890187446
+          },
+          "count": 1,
+          "min": 16.202999,
+          "max": 16.202999
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1811574,
+              41.400663
+            ],
+            "value": 19.679001,
+            "distanceMetres": 0.3405394956898632
+          },
+          "count": 1,
+          "min": 19.679001,
+          "max": 19.679001
+        }
+      }
+    },
+    {
+      "id": "roof-3",
+      "xy": [
+        -35.23804438347298,
+        29.568230045580815
+      ],
+      "location": [
+        2.1807972388496215,
+        41.40036397912595
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1807912388496216%2C41.40035797912595%2C2.1808032388496215%2C41.40036997912595&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1807993,
+              41.400366
+            ],
+            "value": 19.916,
+            "distanceMetres": 0.28325032816861245
+          },
+          "count": 1,
+          "min": 19.916,
+          "max": 19.916
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808023,
+              41.400363
+            ],
+            "value": 38.800999,
+            "distanceMetres": 0.4364466128697359
+          },
+          "count": 1,
+          "min": 38.800999,
+          "max": 38.800999
+        }
+      }
+    },
+    {
+      "id": "grade-3",
+      "xy": [
+        -26.811555509164226,
+        22.497566339028882
+      ],
+      "location": [
+        2.180898152179463,
+        41.40030046256373
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.180892152179463%2C41.40029446256373%2C2.1809041521794628%2C41.40030646256373&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808958,
+              41.400299
+            ],
+            "value": 20.103001,
+            "distanceMetres": 0.2551190163449309
+          },
+          "count": 1,
+          "min": 20.103001,
+          "max": 20.103001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808988,
+              41.400301
+            ],
+            "value": 20.254,
+            "distanceMetres": 0.08065686318483634
+          },
+          "count": 1,
+          "min": 20.254,
+          "max": 20.254
+        }
+      }
+    },
+    {
+      "id": "street-3",
+      "xy": [
+        -48.26079991649561,
+        40.49561941025199
+      ],
+      "location": [
+        2.1806412818853214,
+        41.40046214108575
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1806352818853214%2C41.40045614108575%2C2.1806472818853213%2C41.400468141085746&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806425,
+              41.400464
+            ],
+            "value": 18.158001,
+            "distanceMetres": 0.23058148545252025
+          },
+          "count": 1,
+          "min": 18.158001,
+          "max": 18.158001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806455,
+              41.400461
+            ],
+            "value": 27.612,
+            "distanceMetres": 0.3744273864479754
+          },
+          "count": 1,
+          "min": 27.612,
+          "max": 27.612
+        }
+      }
+    },
+    {
+      "id": "roof-4",
+      "xy": [
+        -45.82495611222029,
+        -4.0091641663922655
+      ],
+      "location": [
+        2.1806704528855954,
+        41.400062349641466
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1806644528855954%2C41.40005634964147%2C2.1806764528855953%2C41.400068349641465&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806715,
+              41.400063
+            ],
+            "value": 18.915001,
+            "distanceMetres": 0.11351907800380072
+          },
+          "count": 1,
+          "min": 18.915001,
+          "max": 18.915001
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1806744,
+              41.400065
+            ],
+            "value": 38.929001,
+            "distanceMetres": 0.44235601031596344
+          },
+          "count": 1,
+          "min": 38.929001,
+          "max": 38.929001
+        }
+      }
+    },
+    {
+      "id": "grade-4",
+      "xy": [
+        -34.8668144332111,
+        -3.050450996168028
+      ],
+      "location": [
+        2.1808016845981384,
+        41.40007096186901
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1807956845981384%2C41.40006496186901%2C2.1808076845981383%2C41.40007696186901&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808029,
+              41.400073
+            ],
+            "value": 20.165001,
+            "distanceMetres": 0.24854910465787247
+          },
+          "count": 2,
+          "min": 20.165001,
+          "max": 20.188999
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808059,
+              41.400075
+            ],
+            "value": 20.177999,
+            "distanceMetres": 0.570940730442663
+          },
+          "count": 2,
+          "min": 20.177999,
+          "max": 20.257
+        }
+      }
+    },
+    {
+      "id": "street-4",
+      "xy": [
+        -62.760265979779966,
+        -5.49081179310245
+      ],
+      "location": [
+        2.180467640238938,
+        41.40004903983527
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.180461640238938%2C41.40004303983527%2C2.180473640238938%2C41.400055039835266&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1804683,
+              41.400048
+            ],
+            "value": 18.431,
+            "distanceMetres": 0.1281958331465414
+          },
+          "count": 1,
+          "min": 18.431,
+          "max": 18.431
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1804713,
+              41.400046
+            ],
+            "value": 24.725,
+            "distanceMetres": 0.45596172552726705
+          },
+          "count": 1,
+          "min": 24.725,
+          "max": 24.725
+        }
+      }
+    },
+    {
+      "id": "roof-5",
+      "xy": [
+        -29.568230045580815,
+        -35.23804438347298
+      ],
+      "location": [
+        2.180865138997946,
+        41.399781817120655
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.180859138997946%2C41.399775817120656%2C2.180871138997946%2C41.399787817120654&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808664,
+              41.399781
+            ],
+            "value": 18.868,
+            "distanceMetres": 0.13914529682164226
+          },
+          "count": 1,
+          "min": 18.868,
+          "max": 18.868
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1808695,
+              41.399778
+            ],
+            "value": 38.904999,
+            "distanceMetres": 0.559612650117394
+          },
+          "count": 1,
+          "min": 38.904999,
+          "max": 38.904999
+        }
+      }
+    },
+    {
+      "id": "grade-5",
+      "xy": [
+        -22.497566339028882,
+        -26.811555509164226
+      ],
+      "location": [
+        2.1809498153357962,
+        41.39985751321187
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1809438153357963%2C41.39985151321187%2C2.180955815335796%2C41.39986351321187&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1809492,
+              41.399858
+            ],
+            "value": 20.132,
+            "distanceMetres": 0.0746764797714855
+          },
+          "count": 1,
+          "min": 20.132,
+          "max": 20.132
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1809522,
+              41.39986
+            ],
+            "value": 20.156,
+            "distanceMetres": 0.34100604252406286
+          },
+          "count": 1,
+          "min": 20.156,
+          "max": 20.156
+        }
+      }
+    },
+    {
+      "id": "street-5",
+      "xy": [
+        -40.49561941025199,
+        -48.26079991649561
+      ],
+      "location": [
+        2.180734275566722,
+        41.39966483225241
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.180728275566722%2C41.39965883225241%2C2.180740275566722%2C41.39967083225241&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1807363,
+              41.399663
+            ],
+            "value": 16.996,
+            "distanceMetres": 0.26491202520548623
+          },
+          "count": 2,
+          "min": 16.993,
+          "max": 16.996
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1807392,
+              41.399669
+            ],
+            "value": 17.055,
+            "distanceMetres": 0.6199511483777378
+          },
+          "count": 2,
+          "min": 17.055,
+          "max": 23.868
+        }
+      }
+    },
+    {
+      "id": "roof-6",
+      "xy": [
+        4.009164166392263,
+        -45.82495611222029
+      ],
+      "location": [
+        2.181267252702463,
+        41.39968671370951
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.181261252702463%2C41.39968071370951%2C2.181273252702463%2C41.399692713709506&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812683,
+              41.399689
+            ],
+            "value": 18.666,
+            "distanceMetres": 0.26911533875303
+          },
+          "count": 2,
+          "min": 18.278,
+          "max": 18.666
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812653,
+              41.399691
+            ],
+            "value": 39.016998,
+            "distanceMetres": 0.5042409421974064
+          },
+          "count": 2,
+          "min": 38.776001,
+          "max": 39.016998
+        }
+      }
+    },
+    {
+      "id": "grade-6",
+      "xy": [
+        3.050450996168026,
+        -34.8668144332111
+      ],
+      "location": [
+        2.1812557714153207,
+        41.39978515192078
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1812497714153207%2C41.39977915192078%2C2.1812617714153206%2C41.39979115192078&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812552,
+              41.399783
+            ],
+            "value": 20.136,
+            "distanceMetres": 0.24425753758885313
+          },
+          "count": 1,
+          "min": 20.136,
+          "max": 20.136
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812522,
+              41.399781
+            ],
+            "value": 20.681,
+            "distanceMetres": 0.5500519496246516
+          },
+          "count": 1,
+          "min": 20.681,
+          "max": 20.681
+        }
+      }
+    },
+    {
+      "id": "street-6",
+      "xy": [
+        5.490811793102447,
+        -62.760265979779966
+      ],
+      "location": [
+        2.1812849965098655,
+        41.39953458192845
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1812789965098656%2C41.39952858192845%2C2.1812909965098655%2C41.39954058192845&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812822,
+              41.399536
+            ],
+            "value": 15.29,
+            "distanceMetres": 0.28186675837605607
+          },
+          "count": 2,
+          "min": 15.277,
+          "max": 15.29
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812792,
+              41.399538
+            ],
+            "value": 15.325,
+            "distanceMetres": 0.6156759678598691
+          },
+          "count": 2,
+          "min": 15.325,
+          "max": 20.238001
+        }
+      }
+    },
+    {
+      "id": "roof-7",
+      "xy": [
+        35.23804438347298,
+        -29.568230045580822
+      ],
+      "location": [
+        2.1816412412446575,
+        41.39983274969645
+      ],
+      "kind": "roof",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1816352412446576%2C41.39982674969645%2C2.1816472412446575%2C41.39983874969645&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1816434,
+              41.399831
+            ],
+            "value": 19.525999,
+            "distanceMetres": 0.2653898348419849
+          },
+          "count": 1,
+          "min": 19.525999,
+          "max": 19.525999
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1816464,
+              41.399829
+            ],
+            "value": 38.794998,
+            "distanceMetres": 0.5998308349502025
+          },
+          "count": 1,
+          "min": 38.794998,
+          "max": 38.794998
+        }
+      }
+    },
+    {
+      "id": "grade-7",
+      "xy": [
+        26.811555509164222,
+        -22.497566339028886
+      ],
+      "location": [
+        2.1815403279148162,
+        41.39989626625867
+      ],
+      "kind": "grade",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1815343279148163%2C41.39989026625867%2C2.181546327914816%2C41.39990226625867&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1815409,
+              41.399898
+            ],
+            "value": 20.118,
+            "distanceMetres": 0.1988241512923328
+          },
+          "count": 1,
+          "min": 20.118,
+          "max": 20.118
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1815378,
+              41.3999
+            ],
+            "value": 20.194,
+            "distanceMetres": 0.46616972163439147
+          },
+          "count": 1,
+          "min": 20.194,
+          "max": 20.194
+        }
+      }
+    },
+    {
+      "id": "street-7",
+      "xy": [
+        48.2607999164956,
+        -40.495619410252
+      ],
+      "location": [
+        2.1817971982089577,
+        41.39973458773665
+      ],
+      "kind": "street",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1817911982089577%2C41.399728587736654%2C2.1818031982089576%2C41.39974058773665&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1818001,
+              41.399733
+            ],
+            "value": 14.553,
+            "distanceMetres": 0.299919434009693
+          },
+          "count": 2,
+          "min": 14.552,
+          "max": 14.553
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1818031,
+              41.399731
+            ],
+            "value": 30.948999,
+            "distanceMetres": 0.6343297778571081
+          },
+          "count": 2,
+          "min": 30.719,
+          "max": 30.948999
+        }
+      }
+    },
+    {
+      "id": "arena-centre",
+      "xy": [
+        0,
+        0
+      ],
+      "location": [
+        2.1812192400471395,
+        41.4000983644112
+      ],
+      "kind": "arena",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1812132400471396%2C41.4000923644112%2C2.1812252400471395%2C41.4001043644112&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812213,
+              41.400098
+            ],
+            "value": 15.555,
+            "distanceMetres": 0.1767294342165425
+          },
+          "count": 1,
+          "min": 15.555,
+          "max": 15.555
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812243,
+              41.400096
+            ],
+            "value": 15.578,
+            "distanceMetres": 0.4977936071836304
+          },
+          "count": 1,
+          "min": 15.578,
+          "max": 15.578
+        }
+      }
+    },
+    {
+      "id": "arena-east",
+      "xy": [
+        12,
+        0
+      ],
+      "location": [
+        2.1813629487704476,
+        41.4000983644112
+      ],
+      "kind": "arena",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1813569487704476%2C41.4000923644112%2C2.1813689487704475%2C41.4001043644112&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1813649,
+              41.400099
+            ],
+            "value": 15.4,
+            "distanceMetres": 0.17763147304511084
+          },
+          "count": 1,
+          "min": 15.4,
+          "max": 15.4
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1813679,
+              41.400097
+            ],
+            "value": 15.411,
+            "distanceMetres": 0.4404554830989995
+          },
+          "count": 1,
+          "min": 15.411,
+          "max": 15.411
+        }
+      }
+    },
+    {
+      "id": "arena-west",
+      "xy": [
+        -12,
+        0
+      ],
+      "location": [
+        2.1810755313238315,
+        41.4000983644112
+      ],
+      "kind": "arena",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1810695313238315%2C41.4000923644112%2C2.1810815313238314%2C41.4001043644112&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1810778,
+              41.400097
+            ],
+            "value": 15.416,
+            "distanceMetres": 0.24281015738542805
+          },
+          "count": 1,
+          "min": 15.416,
+          "max": 15.416
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1810808,
+              41.400095
+            ],
+            "value": 15.43,
+            "distanceMetres": 0.5777738476702945
+          },
+          "count": 1,
+          "min": 15.43,
+          "max": 15.43
+        }
+      }
+    },
+    {
+      "id": "arena-north",
+      "xy": [
+        0,
+        12
+      ],
+      "location": [
+        2.1812192400471395,
+        41.4002061617522
+      ],
+      "kind": "arena",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1812132400471396%2C41.4002001617522%2C2.1812252400471395%2C41.4002121617522&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.18122,
+              41.400207
+            ],
+            "value": 15.424,
+            "distanceMetres": 0.11284654583548803
+          },
+          "count": 1,
+          "min": 15.424,
+          "max": 15.424
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.181223,
+              41.400204
+            ],
+            "value": 15.444,
+            "distanceMetres": 0.39558098228766575
+          },
+          "count": 1,
+          "min": 15.444,
+          "max": 15.444
+        }
+      }
+    },
+    {
+      "id": "arena-south",
+      "xy": [
+        0,
+        -12
+      ],
+      "location": [
+        2.1812192400471395,
+        41.3999905670702
+      ],
+      "kind": "arena",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetFeatureInfo&LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&QUERY_LAYERS=model-superficies-catalunya-lidar-1m-2021-2023%2Cmodel-elevacions-terreny-catalunya-lidar-50cm-2021-2023&STYLES=&FORMAT=image%2Fpng&SRS=EPSG%3A4326&BBOX=2.1812132400471396%2C41.3999845670702%2C2.1812252400471395%2C41.3999965670702&WIDTH=101&HEIGHT=101&X=50&Y=50&INFO_FORMAT=text%2Fplain&FEATURE_COUNT=100",
+      "layers": {
+        "model-elevacions-terreny-catalunya-lidar-50cm-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812167,
+              41.39999
+            ],
+            "value": 15.459,
+            "distanceMetres": 0.22129431302946967
+          },
+          "count": 1,
+          "min": 15.459,
+          "max": 15.459
+        },
+        "model-superficies-catalunya-lidar-1m-2021-2023": {
+          "nearest": {
+            "location": [
+              2.1812137,
+              41.399988
+            ],
+            "value": 15.464,
+            "distanceMetres": 0.5437526758914898
+          },
+          "count": 1,
+          "min": 15.464,
+          "max": 15.464
+        }
+      }
+    }
+  ]
+}

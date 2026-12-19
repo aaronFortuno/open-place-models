@@ -1,0 +1,403 @@
+{
+  "name": "parcial",
+  "width": 100,
+  "height": 100,
+  "scale": 1000,
+  "rotation": 21,
+  "offset": [
+    32,
+    0
+  ],
+  "source": "catastre",
+  "consumerVersion": "0.25.17",
+  "sha256": "2a7b9c266defe16a213c4e8d37b748b2384191aef1a07d36c62e6727ae6dc81f",
+  "terrain": {
+    "provider": "Mapterhorn",
+    "zoom": 14,
+    "fallback": false,
+    "oceanTiles": 0
+  },
+  "sourceFeatureCount": 20,
+  "buildingCount": 7,
+  "roofChecks": [
+    {
+      "name": "roof-0",
+      "location": [
+        2.1817680272086837,
+        41.40013437918093
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025,
+      "actualElevation": 38.95000119861382,
+      "differenceMetres": 4.3567436591729347e-7
+    },
+    {
+      "name": "grade-0",
+      "location": [
+        2.1816367954961406,
+        41.40012576695339
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025,
+      "actualElevation": 19.700000244902842,
+      "differenceMetres": 4.3563769835941457e-7
+    },
+    {
+      "name": "roof-1",
+      "location": [
+        2.181573341096333,
+        41.400414911701745
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025,
+      "actualElevation": 38.95000119861382,
+      "differenceMetres": 4.3567436591729347e-7
+    },
+    {
+      "name": "grade-1",
+      "location": [
+        2.181488664758483,
+        41.40033921561053
+      ],
+      "expectedElevation": 19.699999809265137,
+      "toleranceMetres": 0.025,
+      "actualElevation": 19.70000024490285,
+      "differenceMetres": 4.356377125702693e-7
+    },
+    {
+      "name": "grade-2",
+      "location": [
+        2.1811827086789584,
+        41.40041157690162
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025,
+      "actualElevation": 19.70000024490285,
+      "differenceMetres": 4.3563770546484193e-7
+    },
+    {
+      "name": "grade-5",
+      "location": [
+        2.1809498153357962,
+        41.39985751321187
+      ],
+      "expectedElevation": 19.699999809265137,
+      "toleranceMetres": 0.025,
+      "actualElevation": 19.700000244902856,
+      "differenceMetres": 4.3563771967569664e-7
+    },
+    {
+      "name": "grade-6",
+      "location": [
+        2.1812557714153207,
+        41.39978515192078
+      ],
+      "expectedElevation": 19.699999809265144,
+      "toleranceMetres": 0.025,
+      "actualElevation": 19.70000024490285,
+      "differenceMetres": 4.3563770546484193e-7
+    },
+    {
+      "name": "roof-7",
+      "location": [
+        2.1816412412446575,
+        41.39983274969645
+      ],
+      "expectedElevation": 38.95000076293945,
+      "toleranceMetres": 0.025,
+      "actualElevation": 38.950001198613826,
+      "differenceMetres": 4.3567437302272083e-7
+    },
+    {
+      "name": "grade-7",
+      "location": [
+        2.1815403279148162,
+        41.39989626625867
+      ],
+      "expectedElevation": 19.699999809265137,
+      "toleranceMetres": 0.025,
+      "actualElevation": 19.70000024490285,
+      "differenceMetres": 4.356377125702693e-7
+    },
+    {
+      "name": "tower-3",
+      "location": [
+        2.181818026394256,
+        41.399963617734954
+      ],
+      "expectedElevation": 48,
+      "toleranceMetres": 0.025,
+      "actualElevation": 48.0000004356916,
+      "differenceMetres": 4.3569159657863565e-7
+    },
+    {
+      "name": "tower-4",
+      "location": [
+        2.1818419778481406,
+        41.40025107731095
+      ],
+      "expectedElevation": 41.39999961853027,
+      "toleranceMetres": 0.025,
+      "actualElevation": 41.39999745783057,
+      "differenceMetres": -0.00000216069970093713
+    },
+    {
+      "name": "tower-5",
+      "location": [
+        2.181422827405159,
+        41.40057446933395
+      ],
+      "expectedElevation": 41.39999961853027,
+      "toleranceMetres": 0.025,
+      "actualElevation": 41.39999782022844,
+      "differenceMetres": -0.000001798301831001936
+    }
+  ],
+  "facadeChecks": [
+    {
+      "name": "upper-bay-0",
+      "depthMetres": 0.799979315509363,
+      "positionErrorMetres": 0.0000016287110812645706
+    },
+    {
+      "name": "upper-bay-5",
+      "depthMetres": 0.799981694929571,
+      "positionErrorMetres": 0.000004314045374818038
+    },
+    {
+      "name": "lower-bay-36",
+      "depthMetres": 0.7000034203810841,
+      "positionErrorMetres": 0.000004941414124130919
+    }
+  ],
+  "contacts": [
+    {
+      "name": "wall-foot-0",
+      "groundASL": 15,
+      "gapMM": 0
+    },
+    {
+      "name": "wall-foot-1",
+      "groundASL": 15.000000000000002,
+      "gapMM": 0
+    },
+    {
+      "name": "wall-foot-7",
+      "groundASL": 14.466514072726019,
+      "gapMM": 0
+    }
+  ],
+  "airChecks": [
+    {
+      "name": "arena-0-0",
+      "location": [
+        2.1812192400471395,
+        41.4000983644112
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena-12-0",
+      "location": [
+        2.1813629487704476,
+        41.4000983644112
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena--12-0",
+      "location": [
+        2.1810755313238315,
+        41.4000983644112
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena-0-12",
+      "location": [
+        2.1812192400471395,
+        41.4002061617522
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "arena-0--12",
+      "location": [
+        2.1812192400471395,
+        41.3999905670702
+      ],
+      "minElevation": 17,
+      "maxElevation": 55
+    },
+    {
+      "name": "below-canopy",
+      "location": [
+        2.1817402551544043,
+        41.40015743086672
+      ],
+      "minElevation": 29,
+      "maxElevation": 36
+    }
+  ],
+  "groundChecks": [
+    {
+      "name": "arena-0-0",
+      "groundASL": 15.375000000000002,
+      "airBottom": 17
+    },
+    {
+      "name": "arena-12-0",
+      "groundASL": 15.279602865098639,
+      "airBottom": 17
+    },
+    {
+      "name": "arena--12-0",
+      "groundASL": 15.251925875581856,
+      "airBottom": 17
+    },
+    {
+      "name": "arena-0-12",
+      "groundASL": 15.254312858207555,
+      "airBottom": 17
+    },
+    {
+      "name": "arena-0--12",
+      "groundASL": 15.313071667000257,
+      "airBottom": 17
+    },
+    {
+      "name": "below-canopy",
+      "groundASL": 14.994960504263315,
+      "airBottom": 29
+    }
+  ],
+  "preservedAuxiliaries": [
+    {
+      "id": "ES.SDGC.BU.1637801DF3813F_part1",
+      "location": [
+        2.181324363164241,
+        41.400536450420965
+      ],
+      "topASL": 18.828077751920244
+    },
+    {
+      "id": "ES.SDGC.BU.1637801DF3813F_part12",
+      "location": [
+        2.1819806289793107,
+        41.40015575042077
+      ],
+      "topASL": 17.98971696548064
+    },
+    {
+      "id": "ES.SDGC.BU.1637801DF3813F_part14",
+      "location": [
+        2.1818539702312316,
+        41.40006244265362
+      ],
+      "topASL": 18.000000435634476
+    }
+  ],
+  "audits": [
+    {
+      "id": "terrain",
+      "name": "Terreny",
+      "errors": [],
+      "empty": false,
+      "finite": true,
+      "vertices": 50688,
+      "triangles": 67584,
+      "bbox": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          100,
+          100,
+          8.339205741882324
+        ]
+      },
+      "dimensions": [
+        100,
+        100,
+        8.339205741882324
+      ],
+      "signedVolume": 62681.10180431884,
+      "orientation": "positiva",
+      "edges": {
+        "total": 101376,
+        "boundary": 0,
+        "nonManifold": 0,
+        "orientationConflicts": 0
+      },
+      "closed": true,
+      "components": 8448
+    },
+    {
+      "id": "buildings",
+      "name": "Edificis",
+      "errors": [],
+      "empty": false,
+      "finite": true,
+      "vertices": 2892,
+      "triangles": 5148,
+      "bbox": {
+        "min": [
+          0,
+          0,
+          4.578699588775635
+        ],
+        "max": [
+          96.84639739990234,
+          100,
+          62.83488845825195
+        ]
+      },
+      "dimensions": [
+        96.84639739990234,
+        100,
+        58.25618886947632
+      ],
+      "signedVolume": 40074.41778672473,
+      "orientation": "positiva",
+      "edges": {
+        "total": 7722,
+        "boundary": 0,
+        "nonManifold": 0,
+        "orientationConflicts": 0
+      },
+      "closed": true,
+      "components": 163
+    }
+  ],
+  "warnings": [
+    "Els arbres són una representació procedimental dins de zones verdes, no posicions d’arbres mesurades.",
+    "Les tessel·les vectorials estan generalitzades. Aquesta prova no substitueix cartografia topogràfica de precisió.",
+    "El MET5 de l’ICGC no està disponible per a tot el retall. S’ha utilitzat la font general.",
+    "Catastre: parts de volum, no habitatges identificats. Altures estimades a partir de plantes; no conté formes de coberta. La font substitueix tota la capa d’edificis, sense afegir-hi les envolupants ICGC.",
+    "Model singular del catàleg «La Monumental — plaça de toros de Barcelona» (r1).",
+    "6 fragments d’edificis amb alçària estimada; consulta la procedència de la font.",
+    "Altures de la font sobre el punt més alt de la petjada; coberta plana quan falten dades de forma.",
+    "Aigua: no hi ha geometria exportable d’aquesta capa a les dades carregades.",
+    "Vegetació: no hi ha geometria exportable d’aquesta capa a les dades carregades."
+  ],
+  "buildingIds": [
+    "monumental-barcelona",
+    "ES.SDGC.BU.1637801DF3813F_part1",
+    "ES.SDGC.BU.1637801DF3813F_part12",
+    "ES.SDGC.BU.1637801DF3813F_part14",
+    "ES.SDGC.BU.1637801DF3813F_part16",
+    "ES.SDGC.BU.1737415DF3813H_part1",
+    "ES.SDGC.BU.1737416DF3813H_part2"
+  ],
+  "modesPassed": [
+    "limited",
+    "none"
+  ],
+  "validationStatus": "passed"
+}
