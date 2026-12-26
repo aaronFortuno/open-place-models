@@ -1,17 +1,20 @@
 // Generate the two bounded views of the same low-tide reconstruction.
 // Local +X follows the coast. +Y points to sea. Height is orthometric.
-import {column} from '../models/praia-das-catedrais/r2/coast.mjs';
+
 import {triTable,edgeTable} from 'three/examples/jsm/objects/MarchingCubes.js';
 import {MeshoptSimplifier} from 'meshoptimizer';
 import {rawMeshRayCast} from './clean-print-mesh.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-const folder=new URL('../models/praia-das-catedrais/r2/',import.meta.url);
+const wide=process.argv.includes('--wide');
+const folder=new URL('../models/praia-das-catedrais/'+(wide?'r3/':'r2/'),import.meta.url);
+const {column,rotation,E0,N0,lowTide}=await import(new URL('coast.mjs',folder));
 const file=name=>new URL(name,folder);
-const angle=20.79391712,cos=Math.cos(angle*Math.PI/180),sin=Math.sin(angle*Math.PI/180);
+const angle=wide?12:20.79391712,cos=Math.cos(angle*Math.PI/180),sin=Math.sin(angle*Math.PI/180);
 const local=(u,v)=>[u*cos-v*sin,-u*sin-v*cos];
 const inverse=process.argv.includes('--cutter');
-const N=inverse?664:640,M=inverse?260:240,step=.5,dz=.24,base=2.56,K=116,J=K*(M+1);
+const step=wide?.625:.5,dz=.24,base=2.56,K=116,shift=wide?0:5;
+const N=wide?(inverse?1072:1040):(inverse?664:640),M=wide?(inverse?404:384):(inverse?260:240),J=K*(M+1);
 const dx=step,DZ=dz;
 const val=new Float32Array(2*J),cache=new Int32Array(8*J).fill(-1);
 let P=new Float32Array(3*620000),F=new Uint32Array(6*(P.length/3+12000)),nv=0,nf=0;
@@ -54,7 +57,7 @@ const off=[[0,0,0,0],[1,0,0,1],[0,1,0,0],[0,0,0,1],[0,0,1,0],[1,0,1,1],[0,1,1,0]
 const w=new Float32Array(J),tmp=new Float32Array(J),planes=Array.from({length:5},()=>new Float32Array(J));
 function slice(i){
   const pl=planes[(i+5)%5];
-  for(let j=0;j<=M;j++)column(i*step-N*step/2,j*step-M*step/2-5,w,j*K,K,dz,base);
+  for(let j=0;j<=M;j++)column(i*step-N*step/2,j*step-M*step/2-shift,w,j*K,K,dz,base);
   for(let j=0;j<=M;j++){
     const start=j*K;
     for(let k=0;k<K;k++){
@@ -137,7 +140,7 @@ MeshoptSimplifier.useExperimentalFeatures=true;
 const locks=new Uint8Array(nv);
 let simple,error;
 for(let pass=0;pass<12;pass++){
-  [simple,error]=MeshoptSimplifier.simplifyWithAttributes(F,P,3,new Float32Array(nv),1,[],locks,3*(inverse?82000:116000),.005);
+  [simple,error]=MeshoptSimplifier.simplifyWithAttributes(F,P,3,new Float32Array(nv),1,[],locks,3*(wide?(inverse?164000:182000):(inverse?82000:116000)),.005);
   const seen=new Set(),pin=new Set();
   for(let i=0;i<simple.length;i++){
     const a=simple[i],b=simple[i%3===2?i-2:i+1],key=a*nv+b;
@@ -183,12 +186,12 @@ for(let i=0;i<F.length;i+=3){
 
 console.log({nv,nf,genus:1-(nv-nf/2)/2,error});
 audit();
-assert(nv<65536&&1-(nv-nf/2)/2===3);
+assert(nv<=100000&&1-(nv-nf/2)/2===3);
 const positions=P,indices=F;
 const attribution="Open Place Models contributors. Derived from PNOA orthophotography © IGN/CNIG and MDT2 PNOA 2009–10 © Xunta de Galicia, Instituto de Estudos do Territorio. CC BY 4.0.";
 const coordinates=[0,1,2].map(axis=>positions.filter((_,i)=>i%3===axis));
 const min=coordinates.map(axis=>Math.min(...axis)),max=coordinates.map(axis=>Math.max(...axis));
-const indexBuffer=Uint16Array.from(indices);
+const indexBuffer=nv<65536?Uint16Array.from(indices):Uint32Array.from(indices);
 const binary=Buffer.concat([Buffer.from(positions.buffer),Buffer.from(indexBuffer.buffer)]);
 const document={
   asset:{version:'2.0',generator:'Open Place Models',copyright:attribution,extras:{baseElevation:inverse?0:-base,verticalDatum:'Alicante (orthometric)',previewDirection:[-.65,.53,-.89]}},
@@ -198,7 +201,7 @@ const document={
     {buffer:0,byteOffset:positions.byteLength,byteLength:indexBuffer.byteLength,target:34963}
   ],
   accessors:[{bufferView:0,componentType:5126,count:positions.length/3,type:'VEC3',min,max},
-    {bufferView:1,componentType:5123,count:indices.length,type:'SCALAR'}]
+    {bufferView:1,componentType:nv<65536?5123:5125,count:indices.length,type:'SCALAR'}]
 };
 const json=Buffer.from(JSON.stringify(document)),jsonSize=Math.ceil(json.length/4)*4,binSize=Math.ceil(binary.length/4)*4;
 const glb=Buffer.alloc(28+jsonSize+binSize);
@@ -227,32 +230,32 @@ if(inverse){
  // Keep a narrow envelope of material on the cliff side. The binary
  // negative removes everything down to the actual air/rock interface.
  // Far from the edge the unmodified inland surface retains the cartography.
- const columns=177,rows=77,elevations=[];
+ const columns=wide?201:177,rows=wide?81:77,pitch=wide?3.5:2,elevations=[];
  for(let j=0;j<rows;j++)for(let i=0;i<columns;i++){
-   const u=2*i-176,v=76-2*j;
-   const {D,top,sand}=column(u,v-5,null,0,0);
-   const stock=Math.min(1,Math.max(0,Math.min(165-Math.abs(u),64-Math.abs(v))/4));
+   const u=pitch*(i-(columns-1)/2),v=pitch*((rows-1)/2-j);
+   const {D,top,sand}=column(u,v-shift,null,0,0);
+   const stock=Math.min(1,Math.max(0,Math.min((wide?334:165)-Math.abs(u),(wide?125:64)-Math.abs(v))/4));
    const ground=D>=0?top:Math.max(.01,sand);
-   const allowance=D>=-5.3?Math.max(13.5,top-.06):Math.max(.01,sand+.38);
+   const allowance=D>=(wide?-9:-5.3)?Math.max(wide?16.8:13.5,top-.06):Math.max(.01,sand+.38);
    const weight=Math.min(1,Math.max(0,(.8-D)/.8))*stock;
    const value=ground+(Math.max(ground,allowance)-ground)*weight;
    elevations.push(Math.round(value*100)/100);
  }
  // Illustrative low tide. The interior edge stays behind the cliff line,
  // so only the sea polygon is trimmed and the approach paths are retained.
- const shore=[[-165,29],[-156,43],[-147,46],[-138,43],[-124,45],[-112,41],[-103,34],
+ const shore=wide?[...lowTide,[336,-128],[-336,-128]]:[[-165,29],[-156,43],[-147,46],[-138,43],[-124,45],[-112,41],[-103,34],
    [-93,31],[-76,29],[-62,30],[-48,28],[-32,30],[-17,32],[-3,30],[10,33],[24,34],
    [33,36],[44,35],[62,34],[79,31],[91,35],[103,38],[117,41],[124,48],[140,52],
    [151,51],[163,49],[166,40],[166,-30],[105,-32],[50,-36],[-30,-33],[-88,-28],[-165,-32]];
  const exposedShore=shore.map(([u,v])=>local(u,v).map(x=>+x.toFixed(5)));
- const terrain=JSON.stringify({grid:{step:2,columns,rows,rotation:angle,elevations},exposedShore})+'\n';
+ const terrain=JSON.stringify({grid:{step:pitch,columns,rows,rotation:angle,elevations},exposedShore})+'\n';
  assert(Buffer.byteLength(terrain)<256*1024);
  fs.writeFileSync(file('terrain.json'),terrain);
  plus('cutter-audit.json',{...info,sidecarBytes:Buffer.byteLength(terrain)});
 }else{
- const rot=22*Math.PI/180;
+ const rot=(rotation??22)*Math.PI/180;
  function metres(e,n,h){
-   const [x,z]=local((e-216.2)*Math.cos(rot)+(n-54.4)*Math.sin(rot),5+(n-54.4)*Math.cos(rot)-(e-216.2)*Math.sin(rot));
+   const [x,z]=local((e-E0)*Math.cos(rot)+(n-N0)*Math.sin(rot),shift+(n-N0)*Math.cos(rot)-(e-E0)*Math.sin(rot));
    return [x,h,z];
  }
  function probe(a,b){
@@ -290,5 +293,18 @@ for(const {profiles,foot,sightlines} of rays){
   assert(foot.length===1&&foot[0]>10);
   assert(sightlines.every(s=>s.hits===0),'Unobstructed passage');
 }
-plus('audit.json',{...info,rays});
+const westernChecks=[];
+if(wide){
+  for(const [e,n,lo,hi] of [
+    [-190,10,9,16],[-191,36,7,15],[-46,71,7,16],[-59,14,9,18],
+    [-190,22,0,1.5],[-44,29,0,1.5],[-103,-10,0,1.5],[13,-16,0,1.5],
+    [-23,-41,0,1.5],[60,-35,0,1.5]
+  ]){
+    const hits=probe([e,n,24],[e,n,-1]);
+    console.log('West',e,n,hits);
+    assert(hits.length===1&&hits[0]>lo&&hits[0]<hi,'Western terrain check '+[e,n]);
+    westernChecks.push({e,n,lo,hi,height:hits[0]});
+  }
+}
+plus('audit.json',{...info,rays,...(wide?{westernChecks}:{})});
 }

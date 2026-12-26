@@ -47,7 +47,7 @@ Serve the index and meshes from the same static directory. Run `node scripts/for
 
 ## Terrain with open passages
 
-[Praia das Catedrais](models/praia-das-catedrais/r2/README.md) shows how a consumer can carve a high-detail landform into its own relief. Keep the positive solid as `mesh`. For a complex void, set `landform.cutter` to a closed GLB in the same revision directory as `landform.data`. This replaces the inline `void` in the JSON file. Record both asset dates. Load both together or retain the regional terrain. The cutter uses east, **absolute elevation in the declared vertical datum**, south in metres relative to the horizontal anchor. The gallery solid can have a separate base.
+[Praia das Catedrais](models/praia-das-catedrais/r3/README.md) shows how a consumer can carve a high-detail landform into its own relief. Keep the positive solid as `mesh`. For a complex void, set `landform.cutter` to a closed GLB in the same revision directory as `landform.data`. This replaces the inline `void` in the JSON file. Record both asset dates. Load both together or retain the regional terrain. The cutter uses east, **absolute elevation in the declared vertical datum**, south in metres relative to the horizontal anchor. The gallery solid can have a separate base.
 
 Use a centred, row-major `grid` with `columns`, `rows`, `step` in metres, `rotation` in degrees north of east and `elevations`. Columns advance along the rotated east axis and rows along the rotated south axis. Only the grid rotates. The consumer blends the outer 8 m. A simple optional `exposedShore` polygon of 3–128 local east/south pairs inside this margin excludes marine water at low tide. Omit the repeated closing vertex. Existing square grids with `side` and an inline `void` still work.
 
