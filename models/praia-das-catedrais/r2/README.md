@@ -30,10 +30,17 @@ node scripts/generate-as-catedrais.mjs --cutter
 
 Relleu Obert uses the last two files together. The 177 × 77 grid includes a margin to blend into the regional surface. Subtracting the air volume opens the arches and sculpts the strata without stacking a second base on the terrain. The shore outline suppresses marine water locally. The shaft and arches remain part of the same rock material as the surrounding terrain.
 
+## Five-colour landscape printing
+
+The optional `landform.coast` profile in the catalogue enables separate colours in Relleu Obert 0.25.25 and later. Choose the full landscape model and five materials. The defaults are sand, sea, paths, vegetation and rock, in that order. The gallery GLB remains a single solid. The colour separation happens when the landscape is built.
+
+The main rock volume begins at an illustrative elevation of 1.40 m above the vertical datum. This keeps the low-tide floor and the passage floors in the sand material. Very low isolated rock fragments can share the sand colour. The split represents an approximate contact at print scale. The surface coverage follows a [wider PNOA orthophoto](https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&SRS=EPSG:25829&BBOX=648720,4823750,649430,4824200&WIDTH=1420&HEIGHT=900&FORMAT=image/jpeg) and local observations. A 10.5 m elevation threshold limits the grassland on coarse regional slopes. The upper grassland excludes the gully, the blowhole rim and mapped paths. A 0.04–0.36 mm height variation on the printable upper skin suggests coastal turf. The surrounding regional relief retains its original geometric resolution.
+
 ## Local checks
 
 - [Solid audit](audit.json) and [cutter audit](cutter-audit.json) record two closed, positive-volume meshes, each with three handles. Nine sightlines per arch test three heights and three lateral offsets. Separate vertical probes intersect rock at the crown and at each supporting pier.
 - Relleu Obert 0.25.24, full model at 1:1,500 (−12°) and 1:800 (−20.8°), plus pure relief at 1:800. All 27 sightlines clear in each case. The gully, stack, shaft, beach, sea and inland heights were probed in the generated geometry. Each case split into two 200 × 150 mm pieces with no mesh audit errors. No slicer or physical print validation yet.
+- Relleu Obert 0.25.25, five materials at 1:800 and 1:1,500. Both pieces in each crop retain all five material slots. The three piers have a shared stone/sand interface. All 27 sightlines remain clear.
 
 ## Credit
 
