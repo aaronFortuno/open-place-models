@@ -14,6 +14,7 @@
   },
   "devDependencies": {
     "manifold-3d": "3.5.4",
+    "meshoptimizer": "0.22.0",
     "vite": "8.3.6"
   }
 }
